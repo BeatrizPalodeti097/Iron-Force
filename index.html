@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Force - Suplementos e Roupas de Academia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>Iron Force</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#suplementos">Suplementos</a></li>
+                <li><a href="#roupas">Roupas</a></li>
+                <li><a href="#carrinho">Carrinho (<span id="item-count">0</span>)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="suplementos">
+        <h2>Suplementos</h2>
+        <div class="produtos">
+            <div class="produto" data-id="whey">
+                <img src="whey.jpg" alt="Whey Protein">
+                <h3>Whey Protein</h3>
+                <p>R$ 199,90</p>
+                <button onclick="adicionarCarrinho('Whey Protein', 199.90)">Adicionar ao Carrinho</button>
+            </div>
+            <div class="produto" data-id="creatina">
+                <img src="creatina.jpg" alt="Creatina">
+                <h3>Creatina</h3>
+                <p>R$ 89,90</p>
+                <button onclick="adicionarCarrinho('Creatina', 89.90)">Adicionar ao Carrinho</button>
+            </div>
+            <div class="produto" data-id="pre-treino">
+                <img src="pre-treino.jpg" alt="Pré-Treino">
+                <h3>Pré-Treino</h3>
+                <p>R$ 119,90</p>
+                <button onclick="adicionarCarrinho('Pré-Treino', 119.90)">Adicionar ao Carrinho</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="roupas">
+        <h2>Roupas</h2>
+        <div class="produtos">
+            <div class="produto" data-id="camiseta">
+                <img src="camiseta.jpg" alt="Camiseta">
+                <h3>Camiseta Masculina</h3>
+                <p>R$ 79,90</p>
+                <button onclick="adicionarCarrinho('Camiseta Masculina', 79.90)">Adicionar ao Carrinho</button>
+            </div>
+            <div class="produto" data-id="legging">
+                <img src="legging.jpg" alt="Legging">
+                <h3>Legging Feminina</h3>
+                <p>R$ 99,90</p>
+                <button onclick="adicionarCarrinho('Legging Feminina', 99.90)">Adicionar ao Carrinho</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="carrinho">
+        <h2>Carrinho de Compras</h2>
+        <div id="lista-carrinho">
+            <p>Seu carrinho está vazio.</p>
+        </div>
+        <p>Total: R$ <span id="total">0.00</span></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Iron Force - Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
